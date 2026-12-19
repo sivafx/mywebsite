@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Student Result System</h1>
+    <form action="">
+        <label for="">Enter Hall Ticket</label>
+        <input type="text" id="hallticket">
+        <button type="submit" id = "btn">Submit</button>
+    </form>
+
+    <script>
+        document.getElementById("btn").addEventListener("click",()=>{
+            hallticket = document.getElementById("hallticket").value;
+            if(hallticket=="123"){
+                alert("Pass")
+            }else{
+                alert("Fail")
+            }
+        })
+    </script>
+</body>
+</html>
